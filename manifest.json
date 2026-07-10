@@ -1,0 +1,37 @@
+{
+  "business": "Tienda y Carniceria El Paraiso",
+  "vertical": "retail",
+  "category": "Ethnic market / carniceria",
+  "city": "Hickory NC",
+  "slug": "tienda-y-carniceria-el-paraiso",
+  "art_direction": "Indigo specialty shop; modern retail sans",
+  "theme_key": "shop-indigo",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#12141A",
+    "paper": "#F7F5F1",
+    "accent": "#4F46E5",
+    "secondary": "#F59E0B"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(828) 324-1812",
+    "address": "1205 16th St NE, Hickory 28601",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
